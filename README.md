@@ -6,7 +6,7 @@
 
 I build backend systems from requirements through deployment, including an offline-first point of sale that two wholesale shops use every day.
 
-[Timber & Vinyl portfolio (English / 한국어)](https://leonid-tsoy.pages.dev/) · [Email](mailto:hanugun@gmail.com)
+[Timber & Vinyl portfolio (English / 한국어)](https://leonid-tsoy.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/leo-tsoy/) · [Email](mailto:hanugun@gmail.com)
 
 ## Selected engineering work
 
