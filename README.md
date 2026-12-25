@@ -1,21 +1,11 @@
-# Leonid Tsoy
+# Leonid Tsoy, 레오니드 최
 
-**Backend engineer in Seoul, South Korea** · F-4 visa, no sponsorship required
+Backend engineer in Seoul. I build software that keeps working when things go wrong.
 
-**TypeScript · Java · PostgreSQL**
+- **[Cross out a rule](https://leonid-tsoy.pages.dev/)** and see how a shop's book goes wrong. [The code](https://github.com/Hanugun/portfolio/blob/main/src/lab/shop.ts) has five of them, checked against a real PostgreSQL 18.
+- **Orta**, a sales app for wholesale clothing shops that works without internet. [How it works](https://leonid-tsoy.pages.dev/work/orta/). Its code is private.
+- Before that: Java and Spring Boot for KT GiGA Genie TVs, NestJS for UNHCR and for an art platform.
 
-I build backend systems from requirements through deployment, including an offline-first point of sale that two wholesale shops use every day.
+Java, Spring Boot, TypeScript, Node.js, PostgreSQL, AWS. F-4 visa, no sponsorship needed.
 
-[Timber & Vinyl portfolio (English / 한국어)](https://leonid-tsoy.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/leo-tsoy/) · [Email](mailto:hanugun@gmail.com)
-
-## Selected engineering work
-
-- **[Orta](https://leonid-tsoy.pages.dev/work/orta/)** — Built an offline-first point-of-sale and inventory system with Fastify and PostgreSQL. Two wholesale clothing shops replaced paper records with it and can keep selling when the internet drops.
-- **[Curizm](https://leonid-tsoy.pages.dev/work/curizm/)** — Owned the NestJS/PostgreSQL backend and AWS infrastructure for a multi-tenant art platform with about 300 artists and 3,000 artworks. Built a pipeline that turns artwork into Korean audio guides and subtitles for editor review. [Backend source](https://github.com/Hanugun/curizm)
-- **[Patron](https://leonid-tsoy.pages.dev/work/patron/)** — Built the Java/Spring Boot backend for a digital art display, with WebSocket controls so phones and browsers can change what plays on the screen.
-- **[Mindsight](https://leonid-tsoy.pages.dev/work/mindsight/)** — Built the wellness app's NestJS backend from scratch, with Stripe payments and a chat assistant with moderation and per-user quotas.
-
-## Independent projects
-
-- **[History of Esports](https://leonid-tsoy.pages.dev/work/history-of-esports/)** — Built a documentary pipeline that runs mostly on local models. Agents research, narrate, edit, and check films about pro esports players; I review each finished film. [Watch the films](https://www.youtube.com/@TheHistoryOfEsports)
-- **[CodeHelper](https://leonid-tsoy.pages.dev/work/codehelper/)** — Built a local coding interview practice tool with FastAPI, React, and Ollama. It keeps a generated problem only when two independent solutions agree on every test.
+[Portfolio](https://leonid-tsoy.pages.dev/), [포트폴리오](https://leonid-tsoy.pages.dev/ko/), [résumé](https://leonid-tsoy.pages.dev/resume), [이력서](https://leonid-tsoy.pages.dev/ko/resume), hanugun@gmail.com
